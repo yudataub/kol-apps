@@ -10,6 +10,16 @@
    "size": 41513,
    "url": "https://github.com/yudataub/kol-apps/releases/download/sleeptimer/sleep-timer.apk",
    "sig": "TWnQQoG+BMXPaD0QZmVlEomooPY3j3pJMDfZb9tpJpr3IqpWkWR0Ok6Q4yh7xWJ/5tDGNJzsh498MQ29gXYhbjmLmgmyOzu4A48OtOsu0VG9JH4DyfSDKzgNLrQtHLoUZ5cwsj6lD6tSaqHcdbrFbAwbAaPW9/Toay9dfoVVCzo0RvirSL0CVPBn1m44dwYSDA/qVY6Gs0vCwkXS9/YDqbHEDf3mUzJtgYVFRsNIjUSml+MzMjb0RkH5fSA3Jhv1tK7vnSMnctHQ0iu5HzYO3cGBP95SN2dLwYh6EpdTLrrUj6BBqXFidaZVQ52lTBK2Fp/7X+LxiDyjSfadl/PeKg=="
+  },
+  "pninei": {
+   "title": "פניני הפרשה",
+   "version": 2,
+   "name": "1.1",
+   "notes": "עדכון אוטומטי מהענן",
+   "sha256": "b0847bd87f2f869ea6521e3c3074a42c12c94858fb16507bddbd4db0492f8c17",
+   "size": 246558,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/pninei/pninei.apk",
+   "sig": "Frt0UTHq/1Mhi3VjDQ566iwBHCwzyJKRObkbd0MSKew3BBWe/giiJxIvmwSvI01yAqeGPqElOdTXtMjXDEHpkH4HVBrMqLnOUl7+Olo9w7VF/GzhfVXzRHSorUYxfbISjhwH4c8yFSQwfTyMk9Kt37k5uoZYkpt1rDnXesqhKlS6qeeYKsH2aU3HHKaN5m3d58UYUt9D9h++s8ZLg/V5GHcDofeN+nTDdL7b1SZ3+iqGxNlbWCaW/qlkQpMCgEw21lTc9vNj4NEaM19TvVTtGi+964vFW/hu0cthGmHCcS44A05joK7QuN0emVIU2gig7m9Mn2xdwSbdF3DL19j28Q=="
   }
  }
 }
