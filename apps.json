@@ -53,13 +53,13 @@
   },
   "fulltext": {
    "title": "חיפוש בתוך קבצים",
-   "version": 3,
-   "name": "1.2",
-   "notes": "תיקייה שבחרתם בתוך OneDrive נקראת גם כשהמתג כבוי; המסמכים ושולחן העבודה גם כשהם ב-OneDrive",
-   "sha256": "48d05ff409af35efa8df745c4a20865101263fb9303d781d626f27496071f7f7",
+   "version": 4,
+   "name": "1.3",
+   "notes": "תיקון קטן לשורת הפקודה",
+   "sha256": "acabd007e2aadd7258fe8bac167d5a0118c9a48c6062714e03dc2646bcf30ef6",
    "size": 175104,
    "url": "https://github.com/yudataub/kol-apps/releases/download/fulltext/FullText.exe",
-   "sig": "kzA2NJEV5vnoj+4T005xzMOF3GvVvy9zmnsR/qrc7H4HsekHoD21488JGfJkOugwx1FKwZOLIRF1XV1P0cjZv5as7KCQZHEv29F7NZ7/kU5IVzaI/a/+4exYfCf5xhR81CMt8tWhJc9snSWcG/PQyz6T9gzyrN761xgcbHKGARd4hFzoCFcg8kvLGtr0DW1ElWZaDjAEUbDBkBaIDEhnPbVrUEbsyTn0gGzLitWgukkvRcPOopPpNuTKk8HczKAO0mAlibOK78bQmDwf1OM9SgzlKCfn3RWSYTkkgXpg6nSZ4A9cRcezJyQzlcENgzNbIXsXVjFlo0j1zWTU8QnAOw=="
+   "sig": "UZMKCeqClygLleeJCGioDTy8pyaFLHfCa91r0xDGI9GfdcLhavbsS91mkIv5X2gLq57taaiaQaBloTEz6g4q4ICvjPle9mXWZz4fXdtZG5jsgJJovty0pii1PqD0YXiFMJnmMkIkm6yU8Mzk8mHxPQSgW1OqyF88imR0lhkIVu5ysVf5y+VTURyFHHYmT0B45VhCfwb3l9gTdXft+EHjSeFaRao1eXnrv/V5wuE8uG0fuRZs3wnexe6TEFTKLlcHI0cNB2ISSXX+QG0c665II0f/PSfvFQnsnfcy6w+U7CiaQPf6oZlkGJR/8u9769ebplcEUVeLDcirlDtZdPtzzQ=="
   }
  }
 }
