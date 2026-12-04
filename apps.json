@@ -33,13 +33,13 @@
   },
   "tomarkdown": {
    "title": "ממיר ל-Markdown",
-   "version": 2,
-   "name": "1.1",
-   "notes": "עדכון אוטומטי ונעילה בקוד",
-   "sha256": "bd7db2bb91ddb89fdb86970a257b7c4a55477f6290400969becc39c1b0473b67",
-   "size": 25781,
+   "version": 3,
+   "name": "1.2",
+   "notes": "בדיקת עדכונים ונעילה מהירה ומדויקת יותר",
+   "sha256": "20266f516ff5f28452e38faa65cbf4b1630e87866d005ffcf9396faa5e9720dd",
+   "size": 26007,
    "url": "https://github.com/yudataub/kol-apps/releases/download/tomarkdown/tomarkdown-update.zip",
-   "sig": "uuBvS+F7qcLJBVzPzoThl/axrpiskOeQW2D6VsNCWOO+COEMTjwAhE0+mkqrDGnYdP6bW9FfecbOgfHw63c/TtTd9DVr882oWRSTzk9AF/OEI3PtWIyp4MG6m89MpQT/v8+Y2qRCdmfQjtSY4SEXc6h6hsy1QiHxZOkoKt0OaPN36P5DE4+qaPwpnNgT4UkuZVydVisp+0e0gveZKSdiaO3KVZJuD2SzT7Q8BzREe4GZMvYNhV9MYIzX4keWT6X4pNXAHbEPSSqTNDTOAb3vzTdfroUDstW1/I0E3JORxOFLz4Hco/ALpqBY6t2OMEqxNDdX26D+3Z4B68dTgr6b1g=="
+   "sig": "CKMHJuOu2aZdaH3GU6EvxyP6BY3DIUFHwKEiZ7EUPZioNxyOm+6IDKvjRsCSE+t5dE6rn3FQ0pqEi3eIAR6tqyMsHaNsltR+noqiayqy4A1Z5sf8eKG+9aYsxXXXS6ZS5fI0s59G7uykURX/c7/sLHLw6tDaFnu+xcORnqPipFLhELvJYpaJsTsDGkC40/hwGKZZ3eWM0CPUjAazLVOLqteWFWLNKJ1TNLwHh2qPFabS1mLFHPC+S8Ptyd7ThpTeOjG6LtuXjSoLBRtXvzZWLjuPuo07v2NX54CfOywvODZAyp16Z/JiAiohjakLr1kBcrHWIhqi1EZVA4N6BGEYpg=="
   },
   "recorder": {
    "title": "מקליט שיעורים",
