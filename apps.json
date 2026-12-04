@@ -50,6 +50,16 @@
    "size": 4036060,
    "url": "https://github.com/yudataub/kol-apps/releases/download/recorder/lesson-recorder.zip",
    "sig": "xSkuhb++/c5sFaY/PRF5WvWcsYpXJp7P3Naxbd3FDH6PHAyyyXENjbk7BIZb0tWHOVYYWKzkzKF3v5Nlh+pzPo4oBQRPL9kysBgkiO0w9cktVs83fSvPxPx48fip3t1OuDeD+OFGlmUf9LPv4ejQwx19KGsw1n/XzFqR/6BacfxIPy5TlfLFTmIMgLEL69ZqWAu7syY5vVpPI4DgCoEkIE04Dcu0xD+Yjo8gOJFq894z7Yxv7oCeQUgFIoUKgRK2Jv0Mtw2453lvz5AcoyVou8Yuoi5eRPUzmnyK1vJ/uMJghu0WI7beGcIw3Fvmv6H2IhiWS0kZS8KTmxZOn6tkkw=="
+  },
+  "fulltext": {
+   "title": "חיפוש בתוך קבצים",
+   "version": 1,
+   "name": "1.0",
+   "notes": "גרסה ראשונה באתר: חיפוש בתוך קבצים, כולל חיפוש לפי משמעות בעזרת Claude",
+   "sha256": "a35b235a096b21ea43ed54596072f08887c318b1d1cc734fbecdbf9fdac38956",
+   "size": 174080,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/fulltext/FullText.exe",
+   "sig": "tNSYwSyvRJnQB7HQbWh7TFAd15s45ewd/2+fYNGUG3DdE/xrbvl355vUhjfRNVi7xQjSbRDxyeFvj+m7o3kTizcCYvzfY4ymW1WN2xZ2k4UoXX/PUptlpn8y6sQlksQeciidx22Xw0dQKPHfe0gSakBG+SVWaaj409/Tp6mn7fGGbjT5fVSbEXW5P7GUVZwfyp5BbqEjy+u/6YuOaj4NEOOC3/gz8svohKOwo6EWaiNZMMx2zBnG17/NOrMZ1TN7SZoKF20uOJUGvkJQATTfa0gLE1nGiGQPLML7MEGFRgkX07uiAnzX5XhRG0QSgmjWq4CezscWINfmLj2e6djnBw=="
   }
  }
 }
