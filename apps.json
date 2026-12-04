@@ -30,6 +30,16 @@
    "size": 269824,
    "url": "https://github.com/yudataub/kol-apps/releases/download/fastfind/FastFind.exe",
    "sig": "PB4GOpvJUs+KSPvWFcPZA2RtmTfsS4XUcMTUcnYE17g8H22QFtYRDoxiUvhrGbpnpCP0/cQrs2Yc6u2oSq/p+W7FNBGDc68VIcE3zAnvmqIxCwgyY7ij5wHlNwPI/Om9yrtXKY6fjM50GC0DfYce3HjNFQEqD1oc5oqyXMDfT/v9nrbFy8jWMj7rRY0hUDbM3wQLCC+rkpRU981pmf3DlxAOjYXpZ+FPnJ8e6WFE6Gy0qpXUL/3duhqikijMjRE8Sv0dSU2XkZDc7tu+BqjRQ97AGPL5tGyjUsQuWFrAnbU0rrAHA+1PNhE6uzcyf9IyEi6vDfLAexwfH4kUgklD8A=="
+  },
+  "tomarkdown": {
+   "title": "ממיר ל-Markdown",
+   "version": 2,
+   "name": "1.1",
+   "notes": "עדכון אוטומטי ונעילה בקוד",
+   "sha256": "bd7db2bb91ddb89fdb86970a257b7c4a55477f6290400969becc39c1b0473b67",
+   "size": 25781,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/tomarkdown/tomarkdown-update.zip",
+   "sig": "uuBvS+F7qcLJBVzPzoThl/axrpiskOeQW2D6VsNCWOO+COEMTjwAhE0+mkqrDGnYdP6bW9FfecbOgfHw63c/TtTd9DVr882oWRSTzk9AF/OEI3PtWIyp4MG6m89MpQT/v8+Y2qRCdmfQjtSY4SEXc6h6hsy1QiHxZOkoKt0OaPN36P5DE4+qaPwpnNgT4UkuZVydVisp+0e0gveZKSdiaO3KVZJuD2SzT7Q8BzREe4GZMvYNhV9MYIzX4keWT6X4pNXAHbEPSSqTNDTOAb3vzTdfroUDstW1/I0E3JORxOFLz4Hco/ALpqBY6t2OMEqxNDdX26D+3Z4B68dTgr6b1g=="
   }
  }
 }
