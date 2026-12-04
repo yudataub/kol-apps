@@ -60,6 +60,12 @@
    "size": 175104,
    "url": "https://github.com/yudataub/kol-apps/releases/download/fulltext/FullText.exe",
    "sig": "UZMKCeqClygLleeJCGioDTy8pyaFLHfCa91r0xDGI9GfdcLhavbsS91mkIv5X2gLq57taaiaQaBloTEz6g4q4ICvjPle9mXWZz4fXdtZG5jsgJJovty0pii1PqD0YXiFMJnmMkIkm6yU8Mzk8mHxPQSgW1OqyF88imR0lhkIVu5ysVf5y+VTURyFHHYmT0B45VhCfwb3l9gTdXft+EHjSeFaRao1eXnrv/V5wuE8uG0fuRZs3wnexe6TEFTKLlcHI0cNB2ISSXX+QG0c665II0f/PSfvFQnsnfcy6w+U7CiaQPf6oZlkGJR/8u9769ebplcEUVeLDcirlDtZdPtzzQ=="
+  },
+  "files": {
+   "title": "הקבצים שלי",
+   "locked": [
+    "50F4-5E9E"
+   ]
   }
  }
 }
