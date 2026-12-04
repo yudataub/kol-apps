@@ -20,6 +20,16 @@
    "size": 246558,
    "url": "https://github.com/yudataub/kol-apps/releases/download/pninei/pninei.apk",
    "sig": "Frt0UTHq/1Mhi3VjDQ566iwBHCwzyJKRObkbd0MSKew3BBWe/giiJxIvmwSvI01yAqeGPqElOdTXtMjXDEHpkH4HVBrMqLnOUl7+Olo9w7VF/GzhfVXzRHSorUYxfbISjhwH4c8yFSQwfTyMk9Kt37k5uoZYkpt1rDnXesqhKlS6qeeYKsH2aU3HHKaN5m3d58UYUt9D9h++s8ZLg/V5GHcDofeN+nTDdL7b1SZ3+iqGxNlbWCaW/qlkQpMCgEw21lTc9vNj4NEaM19TvVTtGi+964vFW/hu0cthGmHCcS44A05joK7QuN0emVIU2gig7m9Mn2xdwSbdF3DL19j28Q=="
+  },
+  "fastfind": {
+   "title": "FastFind – חיפוש קבצים מהיר",
+   "version": 2,
+   "name": "1.2",
+   "notes": "עדכון אוטומטי ונעילה בקוד",
+   "sha256": "0bc76c9675f23bb6c29e75bf929465f2a5304b6619efebabdd6c0474ef3f67ba",
+   "size": 269824,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/fastfind/FastFind.exe",
+   "sig": "PB4GOpvJUs+KSPvWFcPZA2RtmTfsS4XUcMTUcnYE17g8H22QFtYRDoxiUvhrGbpnpCP0/cQrs2Yc6u2oSq/p+W7FNBGDc68VIcE3zAnvmqIxCwgyY7ij5wHlNwPI/Om9yrtXKY6fjM50GC0DfYce3HjNFQEqD1oc5oqyXMDfT/v9nrbFy8jWMj7rRY0hUDbM3wQLCC+rkpRU981pmf3DlxAOjYXpZ+FPnJ8e6WFE6Gy0qpXUL/3duhqikijMjRE8Sv0dSU2XkZDc7tu+BqjRQ97AGPL5tGyjUsQuWFrAnbU0rrAHA+1PNhE6uzcyf9IyEi6vDfLAexwfH4kUgklD8A=="
   }
  }
 }
