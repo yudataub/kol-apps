@@ -23,13 +23,13 @@
   },
   "fastfind": {
    "title": "FastFind – חיפוש קבצים מהיר",
-   "version": 2,
-   "name": "1.2",
-   "notes": "עדכון אוטומטי ונעילה בקוד",
-   "sha256": "0bc76c9675f23bb6c29e75bf929465f2a5304b6619efebabdd6c0474ef3f67ba",
-   "size": 269824,
+   "version": 3,
+   "name": "1.3",
+   "notes": "בדיקת עדכונים ונעילה מהירה ומדויקת יותר",
+   "sha256": "e2ef601bf469c61745226a36b264493dac663fdb0e96cf727527713a348558b9",
+   "size": 270336,
    "url": "https://github.com/yudataub/kol-apps/releases/download/fastfind/FastFind.exe",
-   "sig": "PB4GOpvJUs+KSPvWFcPZA2RtmTfsS4XUcMTUcnYE17g8H22QFtYRDoxiUvhrGbpnpCP0/cQrs2Yc6u2oSq/p+W7FNBGDc68VIcE3zAnvmqIxCwgyY7ij5wHlNwPI/Om9yrtXKY6fjM50GC0DfYce3HjNFQEqD1oc5oqyXMDfT/v9nrbFy8jWMj7rRY0hUDbM3wQLCC+rkpRU981pmf3DlxAOjYXpZ+FPnJ8e6WFE6Gy0qpXUL/3duhqikijMjRE8Sv0dSU2XkZDc7tu+BqjRQ97AGPL5tGyjUsQuWFrAnbU0rrAHA+1PNhE6uzcyf9IyEi6vDfLAexwfH4kUgklD8A=="
+   "sig": "IbD2WqL65P0c7/nj4zAsgi4BwKAv7vcCT9SN72CcebxYeKW1vLSmjaD4wNZ6r1Yx4wB/4W3UZkRGLSc+vuXht3g4K16DeTpFsIyJM99cZCuBcZpQJAzCPB3KrQzle9i4IA/gOJT6mK0XUQLsrtlebHdazcUKB2tirzk5RjlZsnJjNcDuCzTefLDqfzXo/BGi6kH/AF4a+ag9FXYw75S8/8cjcSeNpFtLUoEDCsOHbMA3XIMqtwihwcZs5ZVPsU4N169cdb4gkU6i091io1WnJ3AuOFL5DHVDZi17Q86wCiKSMWBEuKw1g6XzivGiHnc/ttjPRh7fOzAwRZBDNtoTRA=="
   },
   "tomarkdown": {
    "title": "ממיר ל-Markdown",
