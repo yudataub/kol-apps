@@ -43,13 +43,13 @@
   },
   "recorder": {
    "title": "מקליט שיעורים",
-   "version": 2,
-   "name": "1.1",
-   "notes": "עדכון אוטומטי ונעילה בקוד",
-   "sha256": "5525cfea3c949a4574d6ef7cccf20d62dab9c1e85f12e63123bf8586777ed4e3",
-   "size": 4036060,
+   "version": 3,
+   "name": "1.2",
+   "notes": "בדיקת עדכונים ונעילה מהירה ומדויקת יותר",
+   "sha256": "7cd1b8be6adf41f33712fb546c986ca7770ab60c3c41e504970563c4e70ebab2",
+   "size": 4036246,
    "url": "https://github.com/yudataub/kol-apps/releases/download/recorder/lesson-recorder.zip",
-   "sig": "xSkuhb++/c5sFaY/PRF5WvWcsYpXJp7P3Naxbd3FDH6PHAyyyXENjbk7BIZb0tWHOVYYWKzkzKF3v5Nlh+pzPo4oBQRPL9kysBgkiO0w9cktVs83fSvPxPx48fip3t1OuDeD+OFGlmUf9LPv4ejQwx19KGsw1n/XzFqR/6BacfxIPy5TlfLFTmIMgLEL69ZqWAu7syY5vVpPI4DgCoEkIE04Dcu0xD+Yjo8gOJFq894z7Yxv7oCeQUgFIoUKgRK2Jv0Mtw2453lvz5AcoyVou8Yuoi5eRPUzmnyK1vJ/uMJghu0WI7beGcIw3Fvmv6H2IhiWS0kZS8KTmxZOn6tkkw=="
+   "sig": "XAshdrjyOLwlUkAsVCQkIAPo7Qjis+OMcMB8uKGhoWCQAR4kr3ILSbcLlfO2x3GyNPpJ7Edwibfj8K8GMEJY3sCperu9GmtphVL6v9QK86T2TuwKM4cl2KSe8kOys5JVbJgFAqHo5cAkl3Vmf1Ct6ZTzotNLJ5gTT8f7ywa2jVR59MeKjNyhzez1p5QhUKXyYSt1qvj5tX+UU4PMaIQZU8xr8iFMkdHpUoZ6EYeu+3bZ96zosAjOqZEfSUUii16E+Hive/n7jlQ3i+PIQfsMq1WkMioca7l/eDsU4tgPIkC1fxhptpMFmUblVIaBjeQ9/kJbOyNNxP/Xe5iQSVFvSA=="
   },
   "fulltext": {
    "title": "חיפוש בתוך קבצים",
