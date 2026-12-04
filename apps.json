@@ -13,13 +13,13 @@
   },
   "pninei": {
    "title": "פניני הפרשה",
-   "version": 2,
-   "name": "1.1",
-   "notes": "עדכון אוטומטי מהענן",
-   "sha256": "b0847bd87f2f869ea6521e3c3074a42c12c94858fb16507bddbd4db0492f8c17",
-   "size": 246558,
+   "version": 3,
+   "name": "1.2",
+   "notes": "בדיקת עדכונים ונעילה מהירה ומדויקת יותר",
+   "sha256": "9ef258a5231d52cdc4398890b346e1a40bb59eeefb949058b192b53e87349e66",
+   "size": 246560,
    "url": "https://github.com/yudataub/kol-apps/releases/download/pninei/pninei.apk",
-   "sig": "Frt0UTHq/1Mhi3VjDQ566iwBHCwzyJKRObkbd0MSKew3BBWe/giiJxIvmwSvI01yAqeGPqElOdTXtMjXDEHpkH4HVBrMqLnOUl7+Olo9w7VF/GzhfVXzRHSorUYxfbISjhwH4c8yFSQwfTyMk9Kt37k5uoZYkpt1rDnXesqhKlS6qeeYKsH2aU3HHKaN5m3d58UYUt9D9h++s8ZLg/V5GHcDofeN+nTDdL7b1SZ3+iqGxNlbWCaW/qlkQpMCgEw21lTc9vNj4NEaM19TvVTtGi+964vFW/hu0cthGmHCcS44A05joK7QuN0emVIU2gig7m9Mn2xdwSbdF3DL19j28Q=="
+   "sig": "bTiJoyCInajGCalGH6/HnsJwio+SNnlhZYsr+qUwihXpieFSJpsbTJ3KaFkocM1GL2rb9KLJ1GG0unwaJ2wFdtya+STbMbpnfUxWRzkaJWpS/WDPYOlb23pmEzHR46qDGtaVAfN/SLAy5ia6rdw3hZtHPWbWsg4RA8ZBLdiEZUT3RhYUgT4dtrz9kOKfQBWN3Djc6il17HABrfu7wOUXkUXOG4N2KY2Zwpjmkd4+xjDRkkrFjguvF6ZheJu7lRgj4/c7+VyeIVD+85/TrY4yfTbwq8zq/RetK+xSgd5YcwcSY+sXNrVtOcuBVzt33PiLeSjkHqUM5b8z1/B/jhxMOQ=="
   },
   "fastfind": {
    "title": "FastFind – חיפוש קבצים מהיר",
