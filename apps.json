@@ -40,6 +40,16 @@
    "size": 25781,
    "url": "https://github.com/yudataub/kol-apps/releases/download/tomarkdown/tomarkdown-update.zip",
    "sig": "uuBvS+F7qcLJBVzPzoThl/axrpiskOeQW2D6VsNCWOO+COEMTjwAhE0+mkqrDGnYdP6bW9FfecbOgfHw63c/TtTd9DVr882oWRSTzk9AF/OEI3PtWIyp4MG6m89MpQT/v8+Y2qRCdmfQjtSY4SEXc6h6hsy1QiHxZOkoKt0OaPN36P5DE4+qaPwpnNgT4UkuZVydVisp+0e0gveZKSdiaO3KVZJuD2SzT7Q8BzREe4GZMvYNhV9MYIzX4keWT6X4pNXAHbEPSSqTNDTOAb3vzTdfroUDstW1/I0E3JORxOFLz4Hco/ALpqBY6t2OMEqxNDdX26D+3Z4B68dTgr6b1g=="
+  },
+  "recorder": {
+   "title": "מקליט שיעורים",
+   "version": 2,
+   "name": "1.1",
+   "notes": "עדכון אוטומטי ונעילה בקוד",
+   "sha256": "5525cfea3c949a4574d6ef7cccf20d62dab9c1e85f12e63123bf8586777ed4e3",
+   "size": 4036060,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/recorder/lesson-recorder.zip",
+   "sig": "xSkuhb++/c5sFaY/PRF5WvWcsYpXJp7P3Naxbd3FDH6PHAyyyXENjbk7BIZb0tWHOVYYWKzkzKF3v5Nlh+pzPo4oBQRPL9kysBgkiO0w9cktVs83fSvPxPx48fip3t1OuDeD+OFGlmUf9LPv4ejQwx19KGsw1n/XzFqR/6BacfxIPy5TlfLFTmIMgLEL69ZqWAu7syY5vVpPI4DgCoEkIE04Dcu0xD+Yjo8gOJFq894z7Yxv7oCeQUgFIoUKgRK2Jv0Mtw2453lvz5AcoyVou8Yuoi5eRPUzmnyK1vJ/uMJghu0WI7beGcIw3Fvmv6H2IhiWS0kZS8KTmxZOn6tkkw=="
   }
  }
 }
