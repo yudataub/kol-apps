@@ -3,13 +3,13 @@
  "apps": {
   "sleeptimer": {
    "title": "טיימר שינה",
-   "version": 2,
-   "name": "1.1",
-   "notes": "עדכון אוטומטי מהענן, ומסך אודות (ⓘ) עם מספר המכשיר",
-   "sha256": "09ac999fdc6715d7c88e179638803b7308aa6a3ea7f57f66d74e12bb361a67d5",
+   "version": 3,
+   "name": "1.2",
+   "notes": "בדיקת עדכונים ונעילה מהירה ומדויקת יותר",
+   "sha256": "92fe3d8d62ef9b80969f8e0a42869e80fffc39feaa7c6ff82a395f66351c8320",
    "size": 41513,
    "url": "https://github.com/yudataub/kol-apps/releases/download/sleeptimer/sleep-timer.apk",
-   "sig": "TWnQQoG+BMXPaD0QZmVlEomooPY3j3pJMDfZb9tpJpr3IqpWkWR0Ok6Q4yh7xWJ/5tDGNJzsh498MQ29gXYhbjmLmgmyOzu4A48OtOsu0VG9JH4DyfSDKzgNLrQtHLoUZ5cwsj6lD6tSaqHcdbrFbAwbAaPW9/Toay9dfoVVCzo0RvirSL0CVPBn1m44dwYSDA/qVY6Gs0vCwkXS9/YDqbHEDf3mUzJtgYVFRsNIjUSml+MzMjb0RkH5fSA3Jhv1tK7vnSMnctHQ0iu5HzYO3cGBP95SN2dLwYh6EpdTLrrUj6BBqXFidaZVQ52lTBK2Fp/7X+LxiDyjSfadl/PeKg=="
+   "sig": "tSxdkb4v63fLSmYxBWnrq2hNft19xrtyqfQNWMI5H7vyTCPjoPdOOo7YWikJaO4WIJcGr8/M4WayZxwXXyp/kKQNRwCrfYAQX1dWAjoMTTNTLHDIPWGSehfuW6W6BXcAsgepZwM/ofScqwRs8b2YshMYTPXxE+NRzMFcnuQUYFTjzvBJLZU9EfO6fPbAOeWb8ynNGZM9NZq8z7z1lMc3YdbYEsgnu6I7QumIbOKNeM1ChI54OCHU2KCz5HZvdpvWoOw3ZHz25yPGN6oOBSrHevUFQgYapZguIXnOu020J0zfmKkatPw+Hjn79M/4bol97x9WcIk1M1fx1kF6Yuk3Eg=="
   },
   "pninei": {
    "title": "פניני הפרשה",
