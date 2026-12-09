@@ -82,6 +82,16 @@
    "size": 211754639,
    "url": "https://github.com/yudataub/kol-apps/releases/download/stickers/hamadbekot-sheli.apk",
    "sig": "Ohk8AMth8pRRr3S037mP0/MDmsReArTTNMqDWD+/ox3h8ea5IGai6HpkiQvIjmMwQwVAt/6QApFWn0EjnWiX80k144Y6igaCj8Jn+Piybt6K1rqeZBEAJmVQlv9bXCwT5hef4zmwJUJXl+fhpk/IlY2xrz1toDJ8hwrxw8XXwbEVXE5ACVH7i3aoQG0v2agm/Ca4PQQNZGd0tQgAmIH1ji46mhPgzCkIIPpexoTXLktotT+xBHXdw5wDu+CpyPEnFKEiWSZVpT+lqQwYUamloGu3bQYTPpoXxCGc7HT+MCpCafGHsRQZQDT1T4S4FjBAMvXbl05Pv2iNfX0G63yXJg=="
+  },
+  "site": {
+   "title": "הקול החמישי",
+   "version": 2,
+   "name": "1.1",
+   "notes": "גרסה ראשונה: כל האתר הקול החמישי על כל המסך",
+   "sha256": "18d0a31a2abd5a9f27567453dbbf7c3ce2a60b31a7caa75e983fc3a6415dfc1e",
+   "size": 45853,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/site/hakol-hachamishi.apk",
+   "sig": "gIgTNQTacpznh1d/LgSWhyeqfkQVVLxekTl1PZfkBKHGFiO41e6Z0Y10tYtDiLCDtx7dIct7pdmhZzRqRdtC6iEgJ2M5WPQt9eFamSo1LMzoQpU+6gY0jw/QhfhIDmkVr9L44GrTQ1AnfgLVwcMu+b8doKBG9S20UMJm9+ro4bwGI3hsikTTqoeNjwjK56BXY2YFPm51VB566h95xqgpR+4SoFpvr9MsKdFkLHqY7pEIzpvw4rCrfUJD1EKR7zyuk4XSFb+6I8upYjBmfkxuYzd/njJc277dT5JaoY7f0BXUOCUo0nxghdCX/hs3gfAlqZpfLI+eLYR6BZtR7U24+g=="
   }
  }
 }
