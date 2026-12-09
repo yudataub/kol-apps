@@ -72,6 +72,16 @@
    "size": 197326,
    "url": "https://github.com/yudataub/kol-apps/releases/download/files/hakvatzim-sheli.apk",
    "sig": "iahgJCKMyvughgzikVP28QEe5r9e0SD8NeeLeL6t5/O3P9qK4aSGTRWZ+0a0i3NEshB8kileEKHKAT1xzIEr630/pexx3yy9dOQFcZpsnZtdqGn3sfQiRiEg3POxmD9RL7SUE9xQCn6eec+Q60Jkp6iUgXJEDaeBhWCP06mkTPTtBdvKYr1koRNDntVqmb+1Uu7p4z4MbRFyp37Ve0ZhqTcrw40WimaQ0fhh3+2rt6ZZr3ht9ebLtOeXRrTAXo36GXD2Ejz8WDNtDkYOsLfLdfHaaTQpTqzZxYMO5cvfvf2q2LJXGL/klNp8G7bAdwd7eCIa0IO9JOpTrhcdoWfDmA=="
+  },
+  "stickers": {
+   "title": "המדבקות שלי",
+   "version": 3,
+   "name": "1.2",
+   "notes": "מדורים חדשים: הודיה לבורא עולם, אהבת ה', אמונה, תפילה, תורה וחודש טוב; חיפוש מדבקה; שליחת מדבקה אחת; 336 מדבקות חדשות",
+   "sha256": "585f580a197c33fb02f75e908b698ea0a4b9d790c5cdee1413c37ea78dc4cd6e",
+   "size": 211754639,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/stickers/hamadbekot-sheli.apk",
+   "sig": "Ohk8AMth8pRRr3S037mP0/MDmsReArTTNMqDWD+/ox3h8ea5IGai6HpkiQvIjmMwQwVAt/6QApFWn0EjnWiX80k144Y6igaCj8Jn+Piybt6K1rqeZBEAJmVQlv9bXCwT5hef4zmwJUJXl+fhpk/IlY2xrz1toDJ8hwrxw8XXwbEVXE5ACVH7i3aoQG0v2agm/Ca4PQQNZGd0tQgAmIH1ji46mhPgzCkIIPpexoTXLktotT+xBHXdw5wDu+CpyPEnFKEiWSZVpT+lqQwYUamloGu3bQYTPpoXxCGc7HT+MCpCafGHsRQZQDT1T4S4FjBAMvXbl05Pv2iNfX0G63yXJg=="
   }
  }
 }
