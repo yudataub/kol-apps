@@ -85,13 +85,13 @@
   },
   "site": {
    "title": "הקול החמישי",
-   "version": 2,
-   "name": "1.1",
-   "notes": "גרסה ראשונה: כל האתר הקול החמישי על כל המסך",
-   "sha256": "18d0a31a2abd5a9f27567453dbbf7c3ce2a60b31a7caa75e983fc3a6415dfc1e",
-   "size": 45853,
+   "version": 3,
+   "name": "1.2",
+   "notes": "☰ בכל דף: סימניות לדפים שמשתמשים בהם הרבה, ניווט ורשימת הנושאים",
+   "sha256": "da35ca79d0e58583a5f5a7ade84d0503ed65bf12534372a3c6a2a1ab3b316277",
+   "size": 54046,
    "url": "https://github.com/yudataub/kol-apps/releases/download/site/hakol-hachamishi.apk",
-   "sig": "gIgTNQTacpznh1d/LgSWhyeqfkQVVLxekTl1PZfkBKHGFiO41e6Z0Y10tYtDiLCDtx7dIct7pdmhZzRqRdtC6iEgJ2M5WPQt9eFamSo1LMzoQpU+6gY0jw/QhfhIDmkVr9L44GrTQ1AnfgLVwcMu+b8doKBG9S20UMJm9+ro4bwGI3hsikTTqoeNjwjK56BXY2YFPm51VB566h95xqgpR+4SoFpvr9MsKdFkLHqY7pEIzpvw4rCrfUJD1EKR7zyuk4XSFb+6I8upYjBmfkxuYzd/njJc277dT5JaoY7f0BXUOCUo0nxghdCX/hs3gfAlqZpfLI+eLYR6BZtR7U24+g=="
+   "sig": "WjhDTpm2CnKpt5yU+/ScGCNGb4Q/uKWHnicyq6vilV51E3bLgUc/d11dssDVw/SCDpoMHHQhe8z9s26aFng8Isdhf6CQDrG/bJF7lUNNcBtwJaUr9VmyVf8AdpfMRXHUTfmw1D9O8Smk+g2Dzly4YJUzHISbqSc6emuQR4NrW7JV0kOA/mJF6i9u6mn7KrZWC1ni8gys7kyrmNhaJJ4U6tVdygZQE+cM/EkWYWCznOMUzSx8Io9zMaE+BZen66pL8EY0eWS0EKGdr9+5Cqw7OErTwbWB4pGwtD54+Hag3r6LV0AyqB68IVAMWb3+c8VzzqT/mgMMtSKTQBzIo2pk3Q=="
   }
  }
 }
