@@ -92,6 +92,16 @@
    "size": 54046,
    "url": "https://github.com/yudataub/kol-apps/releases/download/site/hakol-hachamishi.apk",
    "sig": "WjhDTpm2CnKpt5yU+/ScGCNGb4Q/uKWHnicyq6vilV51E3bLgUc/d11dssDVw/SCDpoMHHQhe8z9s26aFng8Isdhf6CQDrG/bJF7lUNNcBtwJaUr9VmyVf8AdpfMRXHUTfmw1D9O8Smk+g2Dzly4YJUzHISbqSc6emuQR4NrW7JV0kOA/mJF6i9u6mn7KrZWC1ni8gys7kyrmNhaJJ4U6tVdygZQE+cM/EkWYWCznOMUzSx8Io9zMaE+BZen66pL8EY0eWS0EKGdr9+5Cqw7OErTwbWB4pGwtD54+Hag3r6LV0AyqB68IVAMWb3+c8VzzqT/mgMMtSKTQBzIo2pk3Q=="
+  },
+  "notebooks": {
+   "title": "שאל את המחברות",
+   "version": 1,
+   "name": "1.0",
+   "notes": "הגרסה הראשונה",
+   "sha256": "7cc6c46edc15365210311530a582879029df869174019b5e6348ed8d0a1ee9db",
+   "size": 109255,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/notebooks/notebooks-update.zip",
+   "sig": "pk7d6D4MCsFXag6FndYIqdoak+wKK174n5VK38qB05lf7cEhTPQ22YSQOsj2r7ddINnXxvWlEjO81yPVoYt06arYd7lEn/vzHZazHsjSRq/ZtkV09s+gdA91Hi+NpVjHdA5uUuUKpIAVKiWh+MDNRftPXNzMgl3va8de/YvwQGKQI+uIdzO/snAX6zHKjbL+dZm59TIlIIVnCNxdsy03Cx08A2NzekqWlFliz+cS2lbSNcE8hHctRuJgIoghq2v0bVgwbKmrj+xyasYsK9C0MEQIEUm0KxdmWyBeUyjnJF0Gh/M8wED+90mLAx4Sc7SPm9F0RWzmpJgYJfdGym801g=="
   }
  }
 }
