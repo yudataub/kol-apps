@@ -112,6 +112,16 @@
    "size": 70478,
    "url": "https://github.com/yudataub/kol-apps/releases/download/browser/hadafdefan-sheli.apk",
    "sig": "r+q5GxE3qS7m4vwJ5yzB2ZU5khpqXzN6hcN0G/hfvU5JkWfxF663Aa9Y70cmtChN0BuXWCEn51fzE0BqIquj7prybz6ClQHJCGVunzjGPHToo6B3oN077Vs8pKt0nfwAT+hrAPX/132HJ/bX2GV2DASeQxIGK4eMXJvffCM931OdvFsWsklclWbUeWWgNxty4tB08ivdQpQ4gZYXmcgvSc7enY6u3b0riyaLwyZ5vpKwePWmv94IOv3jSb/Mua7MuBEwaUrjkgrA6B1GM6vqq4xQoGsN7kwvHR+NxGc5wPe7u7gqD8o3kwAOxPYxEucjEK6Lh9rp6S0+IHfULvU6XQ=="
+  },
+  "teacher": {
+   "title": "לוח המורה",
+   "version": 2,
+   "name": "1.1",
+   "notes": "לוח המורה: שליטה בכיתה מהטאבלט – נעל, פתח, מחשב רגיל, הצמד דף, וכרטיס לכל תלמיד. ⚙ הגדרות = הלוח המלא.",
+   "sha256": "b6e3087a6dba633e71aed26f00f466c0edcd9dae026c7c4071b99cab229cd18d",
+   "size": 66334,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/teacher/luach-hamore.apk",
+   "sig": "Cll5rPNSkNJYVux7J70zaA9y8ZY1IickcGIiuGRvydKr7GH9pm2rWfMy7gB59aq8HZagNqIO/KWxwONlg2bkoeA/CVvu0aHD5QHBdFb2aTwSv2rJ7P8LzvsEk6qbMx6oi/V/5J+2KdW4g3W2U3n3gRJ9Q6b6ZGdmahEkCm1GaY7VtKk2SFCO5Nnvz4QJY7Tw3t2gnxCoQdMiCpQah2tuoJWY9lwjQR4sJXYImoOhxrwJHARRIt0czBmVy9tUqxBm6CAf0k7NDSc0bpIxHz81ydpD0iWFd57zDsPPuHAnXsQ1/d96HwElM2sPlpT3JVvG3PXW1gmekeFoMrKTXpP7Pw=="
   }
  }
 }
