@@ -102,6 +102,16 @@
    "size": 109255,
    "url": "https://github.com/yudataub/kol-apps/releases/download/notebooks/notebooks-update.zip",
    "sig": "pk7d6D4MCsFXag6FndYIqdoak+wKK174n5VK38qB05lf7cEhTPQ22YSQOsj2r7ddINnXxvWlEjO81yPVoYt06arYd7lEn/vzHZazHsjSRq/ZtkV09s+gdA91Hi+NpVjHdA5uUuUKpIAVKiWh+MDNRftPXNzMgl3va8de/YvwQGKQI+uIdzO/snAX6zHKjbL+dZm59TIlIIVnCNxdsy03Cx08A2NzekqWlFliz+cS2lbSNcE8hHctRuJgIoghq2v0bVgwbKmrj+xyasYsK9C0MEQIEUm0KxdmWyBeUyjnJF0Gh/M8wED+90mLAx4Sc7SPm9F0RWzmpJgYJfdGym801g=="
+  },
+  "browser": {
+   "title": "הדפדפן שלי",
+   "version": 2,
+   "name": "1.1",
+   "notes": "הגרסה הראשונה: כניסה בשם וקוד, סיסמאות שעוברות בין מחשבים וטלפונים, לשוניות, כתובות שמורות, כניסה אוטומטית לבית הספר הווירטואלי",
+   "sha256": "83dbef1673664e77ac9c2b008bd667d4d36b56c5b8b6e7cd1be212564dfec908",
+   "size": 66318,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/browser/hadafdefan-sheli.apk",
+   "sig": "nVpIatnyPusAi3gf4E4GLx+vOXPgGW3r6OSNWcGmPvnPHszDhAtKem/cgw9B99ozPpUPLHPloij66W4FYda80JBIc92HGLwxkVNpYfO/ovApRKrzrXk2WIIT8QwDwtz36LIUSnmo70LLteFGJ7xS1gUBch6jHOumE48RKAHq4uu/OA3lI18JdAPh3YT5MxhLB/TeJPpgHfjBtjs9qZDLGSwARmXyyfIeTsX77w+VcKphqqajhKslEBufapcWrbPb4pe6kzFqSZOfGTWInAoKETgMqLAkhJ3BNuxvDvqBYHz+NPMvXFX2+QBLfY/JtUQKFAunPxmWP/w2JybcX9QMBA=="
   }
  }
 }
