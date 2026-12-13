@@ -105,13 +105,13 @@
   },
   "browser": {
    "title": "הדפדפן שלי",
-   "version": 2,
-   "name": "1.1",
-   "notes": "הגרסה הראשונה: כניסה בשם וקוד, סיסמאות שעוברות בין מחשבים וטלפונים, לשוניות, כתובות שמורות, כניסה אוטומטית לבית הספר הווירטואלי",
-   "sha256": "83dbef1673664e77ac9c2b008bd667d4d36b56c5b8b6e7cd1be212564dfec908",
-   "size": 66318,
+   "version": 3,
+   "name": "1.2",
+   "notes": "אתר הקול החמישי מזהה את התלמיד בכל מכשיר: הרישום בחידונים עובר איתו, והנקודות ממשיכות",
+   "sha256": "c75c8578ad75f4b74e14358c1f59f8a653b4e0d8ad90a3b4938416f216ce00ca",
+   "size": 70475,
    "url": "https://github.com/yudataub/kol-apps/releases/download/browser/hadafdefan-sheli.apk",
-   "sig": "nVpIatnyPusAi3gf4E4GLx+vOXPgGW3r6OSNWcGmPvnPHszDhAtKem/cgw9B99ozPpUPLHPloij66W4FYda80JBIc92HGLwxkVNpYfO/ovApRKrzrXk2WIIT8QwDwtz36LIUSnmo70LLteFGJ7xS1gUBch6jHOumE48RKAHq4uu/OA3lI18JdAPh3YT5MxhLB/TeJPpgHfjBtjs9qZDLGSwARmXyyfIeTsX77w+VcKphqqajhKslEBufapcWrbPb4pe6kzFqSZOfGTWInAoKETgMqLAkhJ3BNuxvDvqBYHz+NPMvXFX2+QBLfY/JtUQKFAunPxmWP/w2JybcX9QMBA=="
+   "sig": "Xdta/Ur8JN1osOZMoYkeAy9LP+HPG+dPwyBV9AmQlMali9gb9AxJSfkWWpeeujBuTCTGQ5a/m+Mh+P/BdCrATYigro/095+ziZEIHLQhYXQx9mPko6DtX80qwqyLXKgHl6UgUbL90MZLaPNZ7ULMVs6uMoIEda4LStRCbpqbI4B2aL1rCGMpWd25fwkfMguIHaoLPGbYrlVjw/Rx8ZVL9TnXT15BWxJTYaaf+P12JOeA6QpFEvDdrjjwPUFr6oMsA+mk2bssM02jdwWEiKXMzVNn7rhf89JvRcLaSQQuP+Gg6az7NuATN2aujFLS3lMpbt0I1Odk84utROwrdvp+8Q=="
   }
  }
 }
