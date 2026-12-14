@@ -105,13 +105,13 @@
   },
   "browser": {
    "title": "הדפדפן שלי",
-   "version": 4,
-   "name": "1.3",
-   "notes": "כניסה אוטומטית לגוגל של משרד החינוך: הכפתורים Classroom, Gmail ו-Drive מכניסים לבד",
-   "sha256": "6862a8b16d6f04d942a2df35dc15f4a35381e837ecada4f4ba2f68007a1aa66e",
-   "size": 70478,
+   "version": 6,
+   "name": "1.5",
+   "notes": "חוסם פרסומות מובנה ביוטיוב",
+   "sha256": "2352c2f706a1805af2b006c165df5c9d0d3c1330610f2ed71b44dc2d6a097821",
+   "size": 74635,
    "url": "https://github.com/yudataub/kol-apps/releases/download/browser/hadafdefan-sheli.apk",
-   "sig": "r+q5GxE3qS7m4vwJ5yzB2ZU5khpqXzN6hcN0G/hfvU5JkWfxF663Aa9Y70cmtChN0BuXWCEn51fzE0BqIquj7prybz6ClQHJCGVunzjGPHToo6B3oN077Vs8pKt0nfwAT+hrAPX/132HJ/bX2GV2DASeQxIGK4eMXJvffCM931OdvFsWsklclWbUeWWgNxty4tB08ivdQpQ4gZYXmcgvSc7enY6u3b0riyaLwyZ5vpKwePWmv94IOv3jSb/Mua7MuBEwaUrjkgrA6B1GM6vqq4xQoGsN7kwvHR+NxGc5wPe7u7gqD8o3kwAOxPYxEucjEK6Lh9rp6S0+IHfULvU6XQ=="
+   "sig": "YhJFPLNdiugeTN6p/UfOUhTx1WqXzZpcUmRIACN7hMPGlb6UEBJQU8BIcrTj+Wyb2Hlfx+k+zXltJNUw37WPRuWikUFOv8IASKQHpRV7uKEg3KKR65esw3AD7p7QrSUr00aWhrUBlHmiCHo8JfW4eRc5pgqdCmKy3PH4zGEtiVEBpcSq1wp7Hk/E6Ode1R4vSJ1rmns/R5ZPq0bsW4zpx09nU9wkyYsvQBL+I5X1p9y6O3bs7h2WfRQ8p0MWAj99xAyxjOx3CgktEa/dvH/lKZKfTLgu9+7Cqs33djrflHZULvyerYP/eoVIjjsMdiyngX1xSm89U+h+63YsgcTIaw=="
   },
   "teacher": {
    "title": "לוח המורה",
