@@ -122,6 +122,16 @@
    "size": 66334,
    "url": "https://github.com/yudataub/kol-apps/releases/download/teacher/luach-hamore.apk",
    "sig": "Cll5rPNSkNJYVux7J70zaA9y8ZY1IickcGIiuGRvydKr7GH9pm2rWfMy7gB59aq8HZagNqIO/KWxwONlg2bkoeA/CVvu0aHD5QHBdFb2aTwSv2rJ7P8LzvsEk6qbMx6oi/V/5J+2KdW4g3W2U3n3gRJ9Q6b6ZGdmahEkCm1GaY7VtKk2SFCO5Nnvz4QJY7Tw3t2gnxCoQdMiCpQah2tuoJWY9lwjQR4sJXYImoOhxrwJHARRIt0czBmVy9tUqxBm6CAf0k7NDSc0bpIxHz81ydpD0iWFd57zDsPPuHAnXsQ1/d96HwElM2sPlpT3JVvG3PXW1gmekeFoMrKTXpP7Pw=="
+  },
+  "googlertl": {
+   "title": "תקציר גוגל מימין לשמאל",
+   "version": 1,
+   "name": "1.0",
+   "notes": "גרסה ראשונה: תקציר ה-AI של גוגל בעברית מימין לשמאל, גם כשהוא באמצע התוצאות",
+   "sha256": "32a40331dc6bcba7c01ac1e0e6cb42eb5041a9485dcfe9fa06855a3ea5a474c3",
+   "size": 5334,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/googlertl/google-ai-rtl.zip",
+   "sig": "k52ckaTT1pwuIMSpXxMqbKkf+dZN+1GoN5e/SJ6WHqEVKsAtMPxoq42E7L9/JIlWL0kB/BVy+22xdcFS4LhZ0KLFWL2ctxojO5Q8sfGskqEXvrUYCJEmG6o0I2KlKmwD8XRY42Yq4QjLhhAdlVYbWvQ1lxJivz4HMfDcpLeMER0Lzy6DHexhimuAgop0FXGx/mzn4xqoOnz3HQshiNb3atSDupnxwOHHfPLgF6Sosv9DilAfSpl6aDkDIYdNtWF1E8eNGFQXfRFIFblhB1BHmyDQXhF8ClxUV/2kJkk2e9/VZFCuBGtaYk3lgjNBuwGUDveuefrfLbH5wBVdpzv3jg=="
   }
  }
 }
