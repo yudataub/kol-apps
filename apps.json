@@ -135,13 +135,13 @@
   },
   "hayom": {
    "title": "היום העברי",
-   "version": 2,
-   "name": "1.1",
-   "notes": "גרסה ראשונה: התאריך העברי בשורה העליונה ובמסך הבית, זמני היום וגדולי ישראל לפי יום הפטירה",
-   "sha256": "e8b8b14848cde1059ed6c3f65fb9379f3755e078855271ba48e3357875c43623",
-   "size": 58098,
+   "version": 3,
+   "name": "1.2",
+   "notes": "הסבר איך פותחים מהתאריך, כפתור שמוסיף ריבוע לחיץ למסך הבית, והתאריך נשאר בשורה גם בזמן עדכון",
+   "sha256": "cd54438cc8e26a48a8b5a23bc650c325c3f352e46f0aea0e45b552c493d59bf6",
+   "size": 62196,
    "url": "https://github.com/yudataub/kol-apps/releases/download/hayom/hayom-haivri.apk",
-   "sig": "MUFi9XziWupRgPrOSS6akKgG25LoCqwFlVk2zMfgqg7tZ9qkG/ZFZgxaCoE1xTp9CnQBa79XYL/MYdcXn4yEE6r6V8bsz+6/so7JjmuNb7Qu0nV4S55cPJr2qsgAzl5NRtS0nZuJsBsfmWWwtyr+7z/kGigx/284GJ4v5yXoskDK+4n1642GfciHhWxobHxABut3UJ2cT/Jyd7LQM54kXEI31zeIlBeJqBy3c4+cDE9TlRIc8Gjwz58WePYXnmsAvY+klmpz5SVH4t8bE4mI1u+t+6vEuIWVm3L60zGME0W+3OG445vOt7ETEXbw5lqxD7zLlAJWyQkoc3NrrizkNg=="
+   "sig": "WdZ7E30k2ZwB3VScTcGYL1IWpIP9crTIuplETGGnme+FNT8fFaC70GjCmNE/xJKRh4+l1HUn9CB/9HrDMfM0gEyWJI63cRzdnQbZ9dxt206s53k+w7NzlH3tIWGpQDqQCNXeoIccNF9wPVHfVEkA7rV0MKed7FemSQQVckQOpyOiHLDazxM0WF6qKC2hCB/j9bI7DB4oGJDrZumzm0eUDSj7mHreQ7m3hpea9OCtnZcwiEDTU/RPOWS4jRX/Sg/yroLaa97hmJ5IIpEI0xPcUt2VstMIcKd5LaYZTL0oCtl2MdtJO+7X90MqaR6RHDW9Sv5X61NgHVXBP7MrWKVXrw=="
   }
  }
 }
