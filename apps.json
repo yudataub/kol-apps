@@ -132,6 +132,16 @@
    "size": 5334,
    "url": "https://github.com/yudataub/kol-apps/releases/download/googlertl/google-ai-rtl.zip",
    "sig": "k52ckaTT1pwuIMSpXxMqbKkf+dZN+1GoN5e/SJ6WHqEVKsAtMPxoq42E7L9/JIlWL0kB/BVy+22xdcFS4LhZ0KLFWL2ctxojO5Q8sfGskqEXvrUYCJEmG6o0I2KlKmwD8XRY42Yq4QjLhhAdlVYbWvQ1lxJivz4HMfDcpLeMER0Lzy6DHexhimuAgop0FXGx/mzn4xqoOnz3HQshiNb3atSDupnxwOHHfPLgF6Sosv9DilAfSpl6aDkDIYdNtWF1E8eNGFQXfRFIFblhB1BHmyDQXhF8ClxUV/2kJkk2e9/VZFCuBGtaYk3lgjNBuwGUDveuefrfLbH5wBVdpzv3jg=="
+  },
+  "hayom": {
+   "title": "היום העברי",
+   "version": 2,
+   "name": "1.1",
+   "notes": "גרסה ראשונה: התאריך העברי בשורה העליונה ובמסך הבית, זמני היום וגדולי ישראל לפי יום הפטירה",
+   "sha256": "e8b8b14848cde1059ed6c3f65fb9379f3755e078855271ba48e3357875c43623",
+   "size": 58098,
+   "url": "https://github.com/yudataub/kol-apps/releases/download/hayom/hayom-haivri.apk",
+   "sig": "MUFi9XziWupRgPrOSS6akKgG25LoCqwFlVk2zMfgqg7tZ9qkG/ZFZgxaCoE1xTp9CnQBa79XYL/MYdcXn4yEE6r6V8bsz+6/so7JjmuNb7Qu0nV4S55cPJr2qsgAzl5NRtS0nZuJsBsfmWWwtyr+7z/kGigx/284GJ4v5yXoskDK+4n1642GfciHhWxobHxABut3UJ2cT/Jyd7LQM54kXEI31zeIlBeJqBy3c4+cDE9TlRIc8Gjwz58WePYXnmsAvY+klmpz5SVH4t8bE4mI1u+t+6vEuIWVm3L60zGME0W+3OG445vOt7ETEXbw5lqxD7zLlAJWyQkoc3NrrizkNg=="
   }
  }
 }
